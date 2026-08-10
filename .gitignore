@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# Output data (audio & video files generated dynamically)
+data/output/*.mp3
+data/output/*.mp4
+
+# OAuth credentials
+client_secrets.json
+token.json
