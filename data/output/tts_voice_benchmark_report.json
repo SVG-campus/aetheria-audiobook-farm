@@ -1,0 +1,47 @@
+[
+  {
+    "voice": "en-US-ChristopherNeural",
+    "gender": "Male",
+    "tone": "Authoritative Ancient Narrator",
+    "synthesis_time_seconds": 3.24,
+    "chars_per_second": 88.3,
+    "file_size_kb": 112.64,
+    "status": "PASS"
+  },
+  {
+    "voice": "en-US-AriaNeural",
+    "gender": "Female",
+    "tone": "Expressive Historical Host",
+    "synthesis_time_seconds": 1.444,
+    "chars_per_second": 198.0,
+    "file_size_kb": 111.38,
+    "status": "PASS"
+  },
+  {
+    "voice": "en-US-GuyNeural",
+    "gender": "Male",
+    "tone": "Calm Philosophical Reader",
+    "synthesis_time_seconds": 1.616,
+    "chars_per_second": 177.0,
+    "file_size_kb": 107.3,
+    "status": "PASS"
+  },
+  {
+    "voice": "en-US-EricNeural",
+    "gender": "Male",
+    "tone": "Deep Resonant Scholar",
+    "synthesis_time_seconds": 3.285,
+    "chars_per_second": 87.1,
+    "file_size_kb": 113.91,
+    "status": "PASS"
+  },
+  {
+    "voice": "en-GB-RyanNeural",
+    "gender": "Male",
+    "tone": "Classic British Literature Voice",
+    "synthesis_time_seconds": 1.513,
+    "chars_per_second": 189.0,
+    "file_size_kb": 106.31,
+    "status": "PASS"
+  }
+]
