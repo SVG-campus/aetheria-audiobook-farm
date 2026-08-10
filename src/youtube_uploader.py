@@ -94,4 +94,9 @@ def upload_video(youtube, video_file, metadata, thumbnail_file=None):
     return response
 
 if __name__ == "__main__":
-    print("[INIT] YouTube Uploader Ready.")
+    print("[INIT] Starting YouTube OAuth authentication flow...")
+    service = get_authenticated_service()
+    if service:
+        print("[SUCCESS] YouTube Data API v3 authenticated! Permanent 'token.json' created.")
+    else:
+        print("[FAIL] Could not authenticate. Please check client_secrets.json.")
